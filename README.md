@@ -2,7 +2,7 @@
 - 👀 I am SEO Web-Writer and i am interested in web3.0
 - 🌱 I’m currently learning Html coding too
 - 💞️ I’m looking to collaborate on web3
-- 📫 How to reach me cvlibam@gmail.com
+- 📫 How to reach me clairelibam.benge@gmail.com
 
 <!---
 ClairelibamCM/ClairelibamCM is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
